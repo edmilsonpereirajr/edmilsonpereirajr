@@ -1,49 +1,144 @@
-# Olá, eu sou o Edmilson 👋
+# Edmilson Pereira Jr. 👋
 
-Desenvolvedor web independente, criador da **SantzzDev**. Gosto de construir ferramentas pequenas e úteis, que funcionam de verdade e que alguém consegue usar sem explicação.
+### Desenvolvedor Web | Criador da SantzzDev
 
-Meu foco é **JavaScript e Node.js**, com HTML e CSS feitos à mão, sem depender de framework quando não precisa. Cuido de testes, segurança básica e de um README que explica tudo.
+Transformo ideias em aplicações web funcionais, ferramentas digitais e soluções que resolvem problemas reais.
 
-🌐 Meu site: [santzzdev.vercel.app](https://santzzdev.vercel.app)
-💼 Aberto a vagas de desenvolvimento web e a projetos para pequenos negócios.
+Sou desenvolvedor web independente e fundador da **SantzzDev**, onde trabalho no desenvolvimento de projetos próprios e soluções digitais. Gosto de entender o problema, estruturar uma solução e transformar essa ideia em um produto funcional.
+
+Tenho interesse em desenvolvimento Full Stack, criação de sistemas, automação de processos e construção de experiências digitais.
+
+🌐 **Portfólio:** [santzzdev.vercel.app](https://santzzdev.vercel.app)
+
+💼 **Disponível para oportunidades profissionais, projetos freelance e parcerias.**
 
 ---
 
-## Projetos
+## 🚀 Projetos em destaque
 
-### 🛍️ [Catálogo com pedido pelo WhatsApp](https://github.com/edmilsonpereirajr/catalogo-whatsapp)
-Catálogo para comércio pequeno: o cliente monta o carrinho e o pedido chega pronto no WhatsApp da loja, sem comissão. Tem painel com senha para o lojista editar produtos, preços e fotos, e um servidor que atende várias lojas.
-`Node.js` `JavaScript` `HTML` `CSS` · 29 testes automáticos
+Aqui estão alguns dos projetos que desenvolvi, explorando diferentes aplicações, tecnologias e soluções.
 
-### 🔗 [Atalho: encurtador de links](https://github.com/edmilsonpereirajr/encurtador-links)
-Encurtador com login e estatísticas de cliques por dia, origem, aparelho e navegador. Não guarda o IP de quem clica e ignora robôs na contagem.
-`Node.js` `SQLite` · sem dependências · 27 testes automáticos
+### 🛍️ Catálogo WhatsApp
+**Catálogo digital e gestão de pedidos para pequenos negócios.**
 
-### 🧾 [Painel Fiscal](https://github.com/edmilsonpereirajr/painel-fiscal)
-Simulador de CBS e IBS usando a calculadora oficial da Receita Federal, mais um conversor de DANFSe (XML para PDF). Um instalador baixa e liga os serviços oficiais sozinho.
-`Node.js` `Java` `Go` · resultado conferido com o exemplo oficial
+Uma solução para comerciantes que desejam apresentar seus produtos pela internet e receber pedidos diretamente pelo WhatsApp. Conta com carrinho de compras e painel administrativo para gerenciar produtos, preços e imagens.
 
-### ✅ [Tarefas com login](https://github.com/edmilsonpereirajr/tarefas-login)
-Lista de tarefas com cadastro e login.
+- Gerenciamento de produtos e catálogo.
+- Carrinho com preparação automática do pedido.
+- Painel administrativo protegido por senha.
+- Estrutura preparada para atender múltiplas lojas.
+- Testes automatizados.
+
+`Node.js` `JavaScript` `HTML` `CSS`
+
+[Ver repositório →](https://github.com/edmilsonpereirajr/catalogo-whatsapp)
+
+### 🔗 Encurtador de Links
+**Gerenciamento de links e análise de acessos.**
+
+Aplicação para criar links curtos e acompanhar informações sobre os acessos recebidos. Possui autenticação e painel de estatísticas para visualizar o desempenho dos links.
+
+- Cadastro e gerenciamento de links.
+- Estatísticas de cliques.
+- Identificação de origem, dispositivo e navegador.
+- Proteção contra contagem de acessos automatizados.
+- Privacidade com ausência de armazenamento de IP.
+- Testes automatizados.
+
+`Node.js` `SQLite`
+
+[Ver repositório →](https://github.com/edmilsonpereirajr/encurtador-links)
+
+### 🧾 Painel Fiscal
+**Ferramentas digitais para cálculos tributários e documentos fiscais.**
+
+Projeto desenvolvido para facilitar tarefas relacionadas à nova tributação sobre o consumo e ao tratamento de documentos fiscais eletrônicos.
+
+- Simulação de CBS e IBS.
+- Cálculos baseados na calculadora oficial da Receita Federal.
+- Conversão de arquivos DANFSe de XML para PDF.
+- Integração com ferramentas e serviços auxiliares.
+
+`Node.js` `Java` `Go`
+
+[Ver repositório →](https://github.com/edmilsonpereirajr/painel-fiscal)
+
+### ⛅ Santzz Dashboard
+**Painel de informações meteorológicas e financeiras.**
+
+Dashboard que reúne informações úteis em uma única interface, utilizando serviços externos para consultar dados atualizados.
+
+- Consulta de previsão do tempo.
+- Cotação de moedas.
+- Busca de endereço por CEP.
+- Integração com APIs públicas.
+
+`JavaScript` `HTML` `CSS` `APIs REST`
+
+[Ver projeto online →](https://santzzdashboard.vercel.app) · [Repositório →](https://github.com/edmilsonpereirajr/santz-dashboard)
+
+### ✅ Tarefas com Login
+**Organização de tarefas com autenticação de usuários.**
+
+Aplicação web que reúne funcionalidades de gerenciamento de tarefas e acesso individualizado por usuário.
+
+- Cadastro de usuários.
+- Sistema de login.
+- Gerenciamento de tarefas.
+
 `Node.js` `JavaScript`
 
-### ⛅ [Painel de clima e cotação](https://github.com/edmilsonpereirajr/santz-dashboard) · [ver no ar](https://santzzdashboard.vercel.app)
-Previsão do tempo e cotação de moedas, com busca por CEP.
-`JavaScript` `HTML` `CSS` · APIs públicas (ViaCEP, Open-Meteo)
+[Ver repositório →](https://github.com/edmilsonpereirajr/tarefas-login)
 
 ---
 
-## Como eu trabalho
+## 🧰 Tecnologias e ferramentas
 
-- **Sem excesso de ferramentas:** uso o que o projeto precisa, e só isso.
-- **Testo antes de entregar:** testes automáticos e conferência no navegador, inclusive no celular.
-- **Segurança desde o começo:** senha com hash, limite de tentativas, validação de tudo que chega do usuário.
-- **Documentação em português**, pensada para quem está começando.
+Tecnologias que utilizo nos meus projetos e no meu processo de desenvolvimento.
 
-## Tecnologias
+**Linguagens e estruturação**
 
-`JavaScript` · `Node.js` · `HTML` · `CSS` · `SQLite` · `Git e GitHub` · `Vercel`
+`JavaScript` `TypeScript` `HTML5` `CSS3`
+
+**Desenvolvimento web**
+
+`Node.js` `React` `Next.js` `Tailwind CSS`
+
+**Banco de dados**
+
+`SQLite` `PostgreSQL` `Supabase`
+
+**Ferramentas e ambiente**
+
+`Git` `GitHub` `VS Code` `Vercel`
 
 ---
 
-Se você tem um comércio e quer receber pedidos pelo WhatsApp de forma organizada, ou procura alguém para uma vaga de desenvolvimento web, fala comigo pelo meu site. 🚀
+## 💡 Minha abordagem de desenvolvimento
+
+Acredito que um bom projeto começa com a compreensão do problema e termina com uma solução que funciona na prática.
+
+- **Planejamento:** entender os objetivos antes de começar a desenvolver.
+- **Organização:** manter o código estruturado e facilitar futuras alterações.
+- **Qualidade:** realizar testes e validar o funcionamento das aplicações.
+- **Segurança:** considerar proteção de dados, autenticação e validação de entradas.
+- **Experiência do usuário:** desenvolver interfaces intuitivas, responsivas e acessíveis.
+- **Evolução contínua:** estudar novas tecnologias e aprimorar os projetos existentes.
+
+---
+
+## 🤝 Vamos conversar?
+
+Estou aberto a oportunidades de trabalho, projetos freelance, colaborações e parcerias na área de tecnologia.
+
+Se você tem uma ideia, precisa de uma solução digital ou procura um desenvolvedor para integrar sua equipe, será um prazer conversar.
+
+🌐 **Portfólio:** [SantzzDev](https://santzzdev.vercel.app)
+
+📷 **Instagram:** [@santzzdev](https://instagram.com/santzzdev)
+
+💻 **GitHub:** [@edmilsonpereirajr](https://github.com/edmilsonpereirajr)
+
+---
+
+<sub>Desenvolvido com dedicação por Edmilson Pereira Jr. | SantzzDev</sub>
