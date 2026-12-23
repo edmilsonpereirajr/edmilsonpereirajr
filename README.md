@@ -1,6 +1,5 @@
  <div align="center">
 
-# EDMILSON PEREIRA JR
 
 ### Desenvolvedor Web · SantzzDev
 
